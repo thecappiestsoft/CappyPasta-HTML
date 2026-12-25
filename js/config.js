@@ -1,4 +1,4 @@
-/* ===== KapiPasta - HTML: ustawienia aplikacji (reszta kodu jest wspólna dla kursów stron WWW) ===== */
+/* ===== CappyPasta - HTML: ustawienia aplikacji (reszta kodu jest wspólna dla kursów stron WWW) ===== */
 window.APPCFG = {
   app: 'kapihtml', ls: 'kapihtml-v1', lst: 'kapihtml-teacher-v1', pfx: 'KAPIHTML1', short: 'HTML',
   courses: {

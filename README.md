@@ -1,6 +1,6 @@
-# KapiPasta - HTML
+# CappyPasta - HTML
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – HTML na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-html/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – HTML na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-html/)
 
 Kurs HTML5 z kapibarą Kapi: od pierwszego znacznika do całej witryny według arkusza egzaminacyjnego. Strony uczniów działają w przeglądarce, w prawdziwym silniku Chrome/Firefox/Edge. Obok kodu jest podgląd z kilkoma szerokościami ekranu, konsolą i walidatorem.
 
@@ -36,7 +36,7 @@ Materiał obejmuje **podstawy i rozszerzenie do egzaminu zawodowego INF.03** (tw
   - pisanie stron (w wielu plikach, także w folderach).
 
   Rozwiązanie jest sprawdzane przez uruchomienie strony i porównanie jej z wzorcem: struktury dokumentu, tekstu, atrybutów, stylów obliczonych, układu bloków (na kilku szerokościach), wysłanych formularzy, kliknięć w odnośniki i ścieżek do plików. Część zadań wymaga też, by kod przeszedł walidator.
-- **KapiWeb** – uruchamianie stron w odizolowanej ramce (`iframe sandbox`):
+- **CappyWeb** – uruchamianie stron w odizolowanej ramce (`iframe sandbox`):
   - pliki projektu (HTML, CSS, JS, obrazy) z folderami i ścieżkami względnymi,
   - konsola jak w Chrome, przechwytywanie formularzy i odnośników, nawigacja między podstronami,
   - podgląd na szerokości telefonu, tabletu i komputera,
@@ -57,7 +57,7 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
-Jest też wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/kapipasta-html.html`.
+Jest też wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/cappypasta-html.html`.
 
 ## Budowanie treści
 
@@ -80,7 +80,7 @@ Wymagania buildu: Node.js 18+, Python 3 z pakietem `playwright` i przeglądarką
 
 ## Struktura
 
-- `js/web/kweb.js` – KapiWeb: uruchamianie stron, sondy, walidator
+- `js/web/kweb.js` – CappyWeb: uruchamianie stron, sondy, walidator
 - `js/webui.js` – widoki lekcji, zadań, podglądu i placu zabaw
 - `js/config.js` – ustawienia aplikacji (kurs, przygody, efekty kształcenia)
 - `content/` – treść kursu, `tools/` – build, weryfikacja i bundle

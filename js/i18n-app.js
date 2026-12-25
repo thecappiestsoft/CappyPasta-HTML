@@ -1,4 +1,4 @@
-/* ===== KapiPasta - HTML: teksty tej aplikacji (przygody, wstęp, wskazówki) ===== */
+/* ===== CappyPasta - HTML: teksty tej aplikacji (przygody, wstęp, wskazówki) ===== */
 Object.assign(WORDS, {
   hydraulik: { pl: { ch: 'Instalacja', les: 'Zlecenie', lv: ['Uszczelka', 'Pomocnik hydraulika', 'Monter rur', 'Hydraulik', 'Instalator', 'Mistrz złączek', 'Spec od pionów', 'Kierownik budowy', 'Główny inżynier', 'Złota Rura HTML'] },
                en: { ch: 'Installation', les: 'Job', lv: ['Washer', 'Plumber’s helper', 'Pipe fitter', 'Plumber', 'Installer', 'Master of joints', 'Riser specialist', 'Site manager', 'Chief engineer', 'Golden Pipe of HTML'] } },
@@ -13,7 +13,7 @@ Object.assign(UI.pl, {
   th_hydraulik: 'Hydraulik', th_hydraulikd: 'Firma „Złota Rura” – zlecenia, instalacje, cenniki i formularze zgłoszeń awarii',
   th_kartograf: 'Kartograf', th_kartografd: 'Pracownia map Kapi – atlasy, legendy, szlaki i opisy krain',
   th_ogrodnik: 'Ogrodnik', th_ogrodnikd: 'Ogród Kapi – grządki, kalendarz siewu, katalog roślin i porady',
-  badCode: 'To nie jest poprawny plik postępu KapiPasta - HTML albo został zmieniony.',
+  badCode: 'To nie jest poprawny plik postępu CappyPasta - HTML albo został zmieniony.',
   sandboxD: 'Własne strony HTML (z CSS i JavaScriptem)',
   tips: ['Każdy dokument zaczynaj od &lt;!DOCTYPE html&gt;.', 'Element &lt;img&gt; zawsze potrzebuje atrybutu alt.', 'Nagłówki h1–h6 układaj po kolei, bez przeskakiwania poziomów.', 'Atrybut id musi być unikalny na stronie.', 'Pole formularza potrzebuje name, żeby jego wartość została wysłana.', 'Znaczniki zamykaj w odwrotnej kolejności niż otwierasz.', 'Sprawdzaj stronę walidatorem.', 'Tabela: wiersze &lt;tr&gt;, komórki &lt;td&gt;, nagłówki &lt;th&gt;.', 'Do wyróżnienia znaczenia używaj &lt;strong&gt; i &lt;em&gt;.', 'Odnośnik do sekcji strony: href="#id".'],
 });
@@ -23,7 +23,7 @@ Object.assign(UI.en, {
   th_hydraulik: 'Plumber', th_hydraulikd: 'The “Golden Pipe” company – jobs, installations, price lists and repair request forms',
   th_kartograf: 'Cartographer', th_kartografd: 'Kapi’s map studio – atlases, legends, trails and descriptions of lands',
   th_ogrodnik: 'Gardener', th_ogrodnikd: 'Kapi’s garden – beds, a sowing calendar, a plant catalogue and tips',
-  badCode: 'This is not a valid KapiPasta - HTML progress file or it has been changed.',
+  badCode: 'This is not a valid CappyPasta - HTML progress file or it has been changed.',
   sandboxD: 'Your own HTML pages (with CSS and JavaScript)',
   tips: ['Start every document with &lt;!DOCTYPE html&gt;.', 'An &lt;img&gt; always needs an alt attribute.', 'Use headings h1–h6 in order, without skipping levels.', 'An id must be unique on the page.', 'A form field needs a name to be sent.', 'Close tags in reverse order of opening.', 'Check your page with the validator.', 'Tables: rows &lt;tr&gt;, cells &lt;td&gt;, headers &lt;th&gt;.', 'Use &lt;strong&gt; and &lt;em&gt; to stress meaning.', 'A link to a page section: href="#id".'],
 });
