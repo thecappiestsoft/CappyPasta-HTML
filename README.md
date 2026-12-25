@@ -1,6 +1,6 @@
 # CappyPasta - HTML
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – HTML na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-html/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – HTML na CappySoft.pl](https://cappysoft.pl/2026/12/11/cappypasta-html/)
 
 Kurs HTML5 z kapibarą Kapi: od pierwszego znacznika do całej witryny według arkusza egzaminacyjnego. Strony uczniów działają w przeglądarce, w prawdziwym silniku Chrome/Firefox/Edge. Obok kodu jest podgląd z kilkoma szerokościami ekranu, konsolą i walidatorem.
 
